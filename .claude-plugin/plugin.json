@@ -1,0 +1,20 @@
+{
+  "name": "natiq-darija",
+  "version": "2.2.0",
+  "description": "Write and humanize authentic Algerian Darija (code-switched Arabic/French and Arabizi) using systematic Algerian phonology, anti-franken-Darija rules, e-commerce niche vocabulary, and 300k+ raw Algerian human comments.",
+  "author": {
+    "name": "Natiq Studio"
+  },
+  "homepage": "https://natiq.studio",
+  "license": "MIT",
+  "keywords": [
+    "algerian-darija",
+    "darija",
+    "algeria",
+    "arabizi",
+    "copywriting",
+    "ecommerce",
+    "marketing",
+    "humanizer"
+  ]
+}
