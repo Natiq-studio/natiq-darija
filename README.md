@@ -172,6 +172,24 @@ Utilisez le prompt système prêt à copier dans [`prompts/gpt-system-prompt.md`
 
 ---
 
+## Contributing & Opening Issues
+
+Algerian Darija is alive, regional, and best improved by real Algerian speakers, marketers, and developers. Contributions and bug reports are very welcome!
+
+- **Found a Moroccan/Fusha leak, weird phrasing, or missing word?** [Open an issue](https://github.com/Natiq-studio/natiq-darija/issues) with the prompt, the awkward output, and how an Algerian would actually say it.
+- **Want to add vocabulary, niche terms, or linter rules?** [Open a pull request](https://github.com/Natiq-studio/natiq-darija/pulls) targeting:
+  - [`data/algerian_words.tsv`](data/algerian_words.tsv), [`data/arabizi_lexicon.tsv`](data/arabizi_lexicon.tsv), or [`data/phrases.tsv`](data/phrases.tsv) for verified words and expressions
+  - [`skills/algerian-darija/references/ecom-niches.md`](skills/algerian-darija/references/ecom-niches.md) for new e-commerce niches or regional variants (Algiers, Oran, Constantine, Kabylie, South)
+  - [`skills/algerian-darija/scripts/lint_darija.py`](skills/algerian-darija/scripts/lint_darija.py) for systematic dialect or AI-slop rules (general linguistic rules preferred over one-off hardcodes)
+
+Before submitting a PR, you can sanity-check your changes with:
+```bash
+claude plugin validate .
+echo "عييت من التخلاط في الكوزينة؟ السومة 2800 دج برك." | python skills/algerian-darija/scripts/lint_darija.py
+```
+
+---
+
 ## License
 
 MIT — Free for commercial and open-source use. Built by [Natiq Studio](https://natiq.studio).
