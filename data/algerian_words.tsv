@@ -1,0 +1,247 @@
+word	category	arabizi	english	nasrellah_dz_freq	meta_ad_freq
+واش	connector	wach	what / interrogative particle	8411	36
+كيفاش	connector	kifach	how	2544	6
+علاش	connector	3lach	why	3822	6
+شكون	connector	chkoun	who	2743	0
+وين	connector	win	where	2855	84
+وقتاش	connector	wa9tach	when (question)	150	0
+شحال	connector	ch7al	how much / how many	2444	1
+دوكا	connector	dorka / doka	now	1619	7
+تاع	connector	ta3 / nta3	of (possessive)	13269	357
+بصح	connector	bessa7 / bs7	but / really	6731	47
+برك	connector	bark / berk	only / just	3020	13
+غير	connector	ghir	only / just	10333	188
+باش	connector	bach / bah	in order to / so that	5866	262
+بلي	connector	bli / belli	that (conjunction)	2803	24
+كيما	connector	kima	like / as	4201	78
+كي	connector	ki	when / as	8957	110
+بزاف	connector	bzaf / bezaf	a lot / very	8003	66
+بلا	connector	bla	without	2128	186
+قاع	connector	ga3	all / at all	1322	46
+كامل	connector	kamel	all / completely	3989	143
+كلش	connector	kolch	everything	1529	32
+والو	connector	walou	nothing	1737	10
+ماشي	connector	machi	not (negation)	3683	28
+كاين	connector	kayen / kayna	there is / available	3426	23
+ماكانش	connector	makach / makanch	there isn't / none	1944	8
+كاش	connector	kach	any / some	754	13
+لازم	connector	lazem	must / necessary	2490	27
+يليق	connector	yliq	should / fits well	125	0
+تسما	connector	tsma	so / that means	224	0
+خاطرش	connector	khatar / khatarch	because	807	8
+باسكو	connector	psq / paskou	because (Fr. parce que)	303	1
+وزيد	connector	w zid	and on top of that	1141	87
+تاني	connector	tani / thani	also / too	2136	10
+ميم	connector	même / mim	even / even if	12	60
+ياك	connector	yak	right? (tag question)	736	0
+المهم	connector	lmohim	anyway / bottom line	995	0
+بلاك	connector	balak	maybe / careful	984	8
+واقيلا	connector	wa9ila	probably / I think	93	0
+زعما	connector	za3ma	supposedly / like	802	0
+مزال	connector	mazal	still / not yet	1112	1
+خلاص	connector	khlas	done / enough / OK	701	15
+صايي	connector	sayi	done / that's it	217	0
+إيه	connector	ih / wah	yes	1036	17
+لالا	connector	lala	no	828	0
+صحا	connector	saha	OK / cheers / thanks	3202	13
+زوج	connector	zouj	two / a pair (never Moroccan جوج)	1600	44
+شوية	connector	chwiya	a little / a bit	1497	10
+ديما	connector	dima	always	2366	36
+سورتو	connector	surtout	especially	122	36
+ديريكت	connector	direct	directly / straight away	1	14
+بارتو	connector	partout	everywhere	10	38
+مكالاه	connector	makalah	no need / don't bother	21	0
+خطيك	connector	khatik	forget / stay away from	76	0
+علابالي	connector	3labali	I know	369	0
+باطل	connector	batel	for free / in vain	220	0
+بالخف	connector	belkhaf	quickly / fast	92	20
+راني	pronoun_ra	rani	I am (present marker)	7895	0
+راك	pronoun_ra	rak	you are (masc.)	1553	59
+راكي	pronoun_ra	raki	you are (fem.)	4415	20
+راهو	pronoun_ra	rah / raho	he / it is	3896	51
+راهي	pronoun_ra	rahi	she / it is	2603	49
+رانا	pronoun_ra	rana	we are	1650	5
+راكم	pronoun_ra	rakom	you all are	656	8
+راهم	pronoun_ra	rahom	they are	1617	10
+مانيش	pronoun_ra	manich	I am not	568	0
+ماراكش	pronoun_ra	marakch	you are not	66	0
+ماراهوش	pronoun_ra	marahouch	he/it is not	74	0
+راح	pronoun_ra	ra7 / raye7	will / going to (future)	4203	238
+روحك	pronoun_ra	ro7ek / ro7i	yourself / myself	3945	62
+حنا	pronoun_ra	7na	we	2443	0
+نتوما	pronoun_ra	ntouma	you (plural)	446	0
+هوما	pronoun_ra	houma	they	663	0
+هاد	pronoun_ra	had / hada / hadi	this / these	6808	358
+ندير	verb	ndir / dir	to do / make	8482	60
+نحوس	verb	n7awes / t7awes	to look for / search	838	4
+حاب	verb	7ab / 7aba / 7abit	want / would like	5147	72
+ديت	verb	dit / nedi	took / got (never Moroccan خديت)	764	7
+شريت	verb	chrit / nechri	bought / buy	857	15
+تخلص	verb	tkhaless	to pay	383	1
+ترقد	verb	tor9od / r9od	to sleep (never Moroccan تنعس)	293	0
+تنوض	verb	tnoud / noud	to wake up / get up	305	0
+نسقسيك	verb	nsa9sik / sa9si	to ask	560	0
+جرب	verb	jarab / jarabt	to try / test	3797	6
+سييت	verb	siyit / tsiyi	tried / try (Fr. essayer)	239	0
+يخدم	verb	yekhdem	to work / function	1847	101
+يمشي	verb	yemchi	to run / work / walk	279	25
+يصلح	verb	yasla7	to work / be useful	388	17
+يبان	verb	yban / tbanli	to appear / seem	2992	27
+سلكتني	verb	salketni / ysalkek	saved me / saves you	193	4
+فريتها	verb	fritha	solved / got it done	25	35
+تتهنى	verb	tethana / yhannik	to get peace of mind / be rid of	620	30
+تخمم	verb	tkhamem	to think / worry	363	4
+تحير	verb	t7ayer	to stress / wonder	118	0
+تكليكي	verb	tcliki	to click / tap	5	121
+تعبز	verb	t3abez	to press (a button)	6	0
+تكوموندي	verb	tcommandi	to order	4	1
+نكونفيرميو	verb	nconfirmiw	to confirm (an order)	0	0
+ابعتلي	verb	ab3atli	send me	58	0
+تعيطلي	verb	t3ayatli	to call (on phone)	59	0
+يشدلك	verb	ychedlek / yched	to last / hold up	169	20
+يفسد	verb	yefsed	to break / spoil	100	8
+يتكسر	verb	yetkasser	to break	27	8
+تحط	verb	t7ot / 7ot	to put / place	861	34
+تبلاصي	verb	tplaci	to place / install	0	5
+جبنالك	verb	jebnalek	we brought you	28	100
+تديبلاصي	verb	tdeplaci	to go out / commute	0	0
+يتشارجا	verb	yetcharga	to charge (battery)	8	0
+تبروتيجي	verb	tprotigi	to protect	0	7
+تبروفيتي	verb	tprofiti	to take advantage of	9	0
+تستيكي	verb	tstiki	to groom / sharpen look	3	10
+تنحي	verb	tna7i	to remove / take off	640	47
+تولي	verb	twali	to become	11823	285
+تلقى	verb	tal9a	to find	725	12
+تحفر	verb	ta7far	to drill / dig	2	39
+ترفد	verb	tarfed	to carry / lift / hold	118	2
+تسقم	verb	tsagam	to fix / straighten	41	0
+تستنى	verb	testana	to wait	209	8
+تتيق	verb	tti9	to trust	8	0
+تندم	verb	tandem	to regret	328	1
+تهدر	verb	tahdar	to talk / speak	1504	0
+تشوف	verb	tchouf / chouf	to see / look	3947	36
+تسمع	verb	tasma3	to hear / listen	471	2
+ارواح	verb	arwa7	come (here)	370	3
+تتبحرلك	verb	tetba7arlek	to get lost / misplaced	2	13
+تتحل	verb	tethal	to open / get solved	154	0
+يسكر	verb	ysaker	to close / hang up	1689	0
+يتقطع	verb	yet9ata3	to tear / snap (hair/fabric)	54	8
+يزيت	verb	yzayet	to get oily/greasy	9	0
+مليح	adjective	mli7 / mli7a	good / nice (never Moroccan مزيان)	4067	56
+شباب	adjective	chbab / chaba	beautiful / nice (never Moroccan زوين)	2569	72
+هايل	adjective	hayel / hayla	awesome / great	2797	2
+فور	adjective	fort	strong / top-notch	354	0
+واعر	adjective	wa3er	awesome / tough	341	0
+يهبل	adjective	yhabel / thabel	stunning / amazing	2199	0
+روعة	adjective	raw3a	wonderful / gorgeous	4226	0
+طوب	adjective	top	top / excellent	532	0
+بومبا	adjective	bomba	a hit / awesome	9	0
+صوليد	adjective	solide	sturdy / durable	0	21
+نقي	adjective	n9i / n9iya	clean / pure / neat	157	45
+خفيف	adjective	khfif / khfifa	lightweight	809	45
+ثقيل	adjective	t9il / t9ila	heavy / slow	182	0
+ساهل	adjective	sahel / sahla	easy	757	66
+قاسح	adjective	9ase7	hard / tough	32	0
+رطب	adjective	rtab / ratba	soft / smooth	288	0
+ناشف	adjective	nachef / nachfa	dry	72	8
+مقصف	adjective	m9asef	split / damaged (hair)	1	0
+عيان	adjective	3ayan / 3yit	tired / poor quality (never متعب)	366	15
+تعبان	adjective	ta3ban	tired / weak	39	0
+غالي	adjective	ghali / ghalya	expensive	637	0
+رخيص	adjective	rkhis / rkhisa	cheap / affordable	66	0
+جديد	adjective	jdid / jdida	new	2915	13
+قديم	adjective	9dim / 9dima	old	615	25
+براتيك	adjective	pratique	practical	2	17
+آلاز	adjective	à l'aise	comfortable / at ease	14	19
+خويا	everyday_noun	khouya	brother / bro	1860	17
+ختي	everyday_noun	khti / okhti	sister	16156	8
+خاوتي	everyday_noun	khawti	my brothers / folks	772	0
+لبنات	everyday_noun	lbnat	girls / ladies	3934	0
+مدام	everyday_noun	madame	ma'am / madam	332	0
+جماعة	everyday_noun	jma3a	everyone / folks	492	0
+حاجة	everyday_noun	7aja	thing / item	3254	75
+عفسة	everyday_noun	3afsa / 3fayes	thing / gadget / trick	131	58
+صوالح	everyday_noun	swale7	stuff / things	248	2
+دوزان	everyday_noun	douzan	tools / gear / equipment	11	2
+قش	everyday_noun	9ach	clothes / clutter	78	0
+بلاصة	everyday_noun	blasa	place / space	443	65
+الماكلة	everyday_noun	lmakla	food	183	22
+التصاور	everyday_noun	tsawer	photos / pictures	90	0
+السومة	everyday_noun	souma	price	41	0
+الدراهم	everyday_noun	drahem	money	791	10
+الغاشي	everyday_noun	lghachi	people / crowd	96	0
+الدراري	everyday_noun	drari	kids / children	953	0
+الحوانت	everyday_noun	l7wanet	shops / stores	58	0
+الدار	everyday_noun	dar	home / house	2281	141
+نهار	everyday_noun	nhar	day	1431	5
+سمانة	everyday_noun	simana	week	160	0
+دقيقة	everyday_noun	d9i9a	minute	458	13
+سوايع	everyday_noun	swaye3	hours	756	0
+إسمك	everyday_noun	ismek	your name (never Moroccan سميتك)	331	0
+مليون	everyday_noun	melyoun	10,000 DA (1,000,000 centimes)	1924	0
+الحيط	everyday_noun	l7it	wall	101	48
+الرقاد	everyday_noun	r9ad	sleep	47	0
+التخلاط	everyday_noun	takhlata / khalouta	mess / clutter	25	9
+سطر	everyday_noun	satar	sharp ache / pain	15	6
+كاليتي	loanword	qualité	quality (never قواليتي)	16	8
+كوموند	loanword	commande	order	7	30
+ليفريزون	loanword	livraison	delivery	2	7
+كليون	loanword	client	client / customer (never Moroccan كليان)	3	0
+ستوك	loanword	stock	stock / inventory	0	0
+برومو	loanword	promo	promotion / discount	6	0
+تليفون	loanword	telephone	phone	415	25
+بورطابل	loanword	portable	mobile phone	9	0
+كوزينة	loanword	kouzina	kitchen	197	70
+بوطاجي	loanword	potager	kitchen counter	13	29
+بلاكار	loanword	placard	cupboard / closet	20	2
+فريجيدار	loanword	frigidaire	fridge	43	8
+كليم	loanword	clim	air conditioner	7	29
+دوش	loanword	douche	shower / bathroom	53	47
+طابلة	loanword	tabla	table	91	19
+ساك	loanword	sac	bag	74	5
+بيرو	loanword	bureau	desk / office	7	8
+لاصال	loanword	la salle	gym	7	2
+بوطون	loanword	bouton	button	0	0
+فيديو	loanword	video	video	3672	358
+ميساج	loanword	message	message / DM	140	0
+باج	loanword	page	social media page	19	0
+سيت	loanword	site	website	41	0
+طوموبيل	loanword	tomobil	car	52	8
+كروسة	loanword	karoussa	car / trolley	2	10
+كيتمان	loanword	kitman	earphones	13	0
+شارجور	loanword	chargeur	charger	7	7
+تريسيتي	loanword	trisiti	electricity	39	6
+بريزة	loanword	prise	power outlet	0	0
+بالي	loanword	balai	broom (never Moroccan شطابة)	244	20
+فروطوار	loanword	frottoir	squeegee / mop	1	0
+طابلية	loanword	tablier	apron	5	10
+ماكينة	loanword	makina	machine / trimmer	3	11
+سيروم	loanword	serum	serum	17	0
+شامبوان	loanword	shampoing	shampoo	12	3
+سيشوار	loanword	sechoir	hair dryer	6	0
+لاطاي	loanword	la taille	clothing size	122	0
+باسكيت	loanword	basket	sneakers	23	0
+تريكو	loanword	tricot	t-shirt / sweater	76	0
+سروال	loanword	serwal	pants / trousers	53	1
+قندورة	loanword	gandoura	traditional Algerian dress	187	0
+روايض	loanword	rwayed	wheels / tires	116	4
+لاكول	loanword	la colle	glue / adhesive	0	11
+مودام	loanword	modem	router / modem	2	7
+كونيكسيون	loanword	connexion	internet connection	6	0
+أبليكاسيون	loanword	application	mobile app	13	0
+التوصيل	ecom_niche	tawsil / livraison	delivery	50	78
+الاستلام	ecom_niche	istilam	cash on delivery (الدفع عند الاستلام)	9	7
+ولاية	ecom_niche	wilaya	province (58 wilayas)	636	68
+المواعن	ecom_niche	lma3en	dishes / kitchenware	130	15
+الشعر	ecom_niche	cha3r	hair (never Moroccan الزغبة)	1169	44
+البشرة	ecom_niche	bachra	skin	185	17
+الوجه	ecom_niche	lwajh	face	1309	0
+الظهر	ecom_niche	dhar	back (body)	103	0
+الرقبة	ecom_niche	ra9ba	neck	32	19
+المفاصل	ecom_niche	mafasel	joints	13	7
+الرطوبة	ecom_niche	rotouba	humidity / moisture	17	8
+السخانة	ecom_niche	skhana	heat	72	42
+الغبرة	ecom_niche	ghabra	dust	97	17
+الحساسية	ecom_niche	7asasiya	allergy / sensitivity	80	14
+تيزانة	ecom_niche	tisane	herbal tea	23	1
+السلعة	ecom_niche	sel3a	merchandise / product	54	0

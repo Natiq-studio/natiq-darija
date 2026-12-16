@@ -1,0 +1,168 @@
+{
+  "description": "Empirical Algerian vs. Moroccan/Fusha/Levantine frequency ratios measured across 300,062 raw unedited comments from nasrellahkharroubi/DarijaDz, DarijaDZ_SA, and DarijaDZ_Transliteration.",
+  "raw_comment_rows_scanned": 300062,
+  "moroccan_filtered_dz_rows": 297222,
+  "pure_dz_meta_ad_transcripts": 484,
+  "comparisons": [
+    {
+      "concept": "two / pair",
+      "algerian": "زوج",
+      "algerian_count": 1610,
+      "non_algerian": "جوج",
+      "non_algerian_count": 30,
+      "dz_to_other_ratio": "53.7x"
+    },
+    {
+      "concept": "marriage",
+      "algerian": "زواج",
+      "algerian_count": 562,
+      "non_algerian": "جواج",
+      "non_algerian_count": 0,
+      "dz_to_other_ratio": "562:0"
+    },
+    {
+      "concept": "possessive 'of'",
+      "algerian": "تاع / نتاع",
+      "algerian_count": 10295,
+      "non_algerian": "ديال",
+      "non_algerian_count": 1363,
+      "dz_to_other_ratio": "7.6x"
+    },
+    {
+      "concept": "now",
+      "algerian": "دوكا / دوك / درك / دروك",
+      "algerian_count": 1651,
+      "non_algerian": "دابا",
+      "non_algerian_count": 51,
+      "dz_to_other_ratio": "32.4x"
+    },
+    {
+      "concept": "what",
+      "algerian": "واش / وش",
+      "algerian_count": 8557,
+      "non_algerian": "شنو / أشنو",
+      "non_algerian_count": 112,
+      "dz_to_other_ratio": "76.4x"
+    },
+    {
+      "concept": "good / nice",
+      "algerian": "مليح / شباب / هايل / فور",
+      "algerian_count": 8851,
+      "non_algerian": "زوين / مزيان",
+      "non_algerian_count": 401,
+      "dz_to_other_ratio": "22.1x"
+    },
+    {
+      "concept": "look for",
+      "algerian": "نحوس / تحوس / يحوس",
+      "algerian_count": 974,
+      "non_algerian": "كتقلب / نقلب",
+      "non_algerian_count": 20,
+      "dz_to_other_ratio": "48.7x"
+    },
+    {
+      "concept": "want",
+      "algerian": "حاب / حابة / حبيت / نحب",
+      "algerian_count": 4550,
+      "non_algerian": "بغيت",
+      "non_algerian_count": 832,
+      "dz_to_other_ratio": "5.5x"
+    },
+    {
+      "concept": "took / bought",
+      "algerian": "ديت / شريت",
+      "algerian_count": 450,
+      "non_algerian": "خديت / خذيت",
+      "non_algerian_count": 23,
+      "dz_to_other_ratio": "19.6x"
+    },
+    {
+      "concept": "tired / tiring",
+      "algerian": "عييت / عيّان / تعبان / مكسّر",
+      "algerian_count": 442,
+      "non_algerian": "متعب",
+      "non_algerian_count": 19,
+      "dz_to_other_ratio": "23.3x"
+    },
+    {
+      "concept": "sleep",
+      "algerian": "رقد / ترقد / نرقد / الرقاد",
+      "algerian_count": 345,
+      "non_algerian": "نعست / تنعس",
+      "non_algerian_count": 17,
+      "dz_to_other_ratio": "20.3x"
+    },
+    {
+      "concept": "your name",
+      "algerian": "إسمك / اسمك / اسمي",
+      "algerian_count": 553,
+      "non_algerian": "سميتك / سميتي",
+      "non_algerian_count": 23,
+      "dz_to_other_ratio": "24.0x"
+    },
+    {
+      "concept": "there isn't",
+      "algerian": "ماكانش / ماكاش / مكاش",
+      "algerian_count": 1051,
+      "non_algerian": "ماكاينش",
+      "non_algerian_count": 2,
+      "dz_to_other_ratio": "525.5x"
+    },
+    {
+      "concept": "OK / yes",
+      "algerian": "إيه / واه / صحا / خلاص / صايي",
+      "algerian_count": 2930,
+      "non_algerian": "واخا",
+      "non_algerian_count": 49,
+      "dz_to_other_ratio": "59.8x"
+    },
+    {
+      "concept": "quickly",
+      "algerian": "بالخف / تم تم",
+      "algerian_count": 77,
+      "non_algerian": "دغيا / في الساع",
+      "non_algerian_count": 9,
+      "dz_to_other_ratio": "8.6x"
+    },
+    {
+      "concept": "only",
+      "algerian": "برك / غير",
+      "algerian_count": 3038,
+      "non_algerian": "فقط (Fusha)",
+      "non_algerian_count": 1842,
+      "dz_to_other_ratio": "1.6x"
+    },
+    {
+      "concept": "but",
+      "algerian": "بصح",
+      "algerian_count": 6819,
+      "non_algerian": "ولكن (Fusha)",
+      "non_algerian_count": 1360,
+      "dz_to_other_ratio": "5.0x"
+    },
+    {
+      "concept": "like / as",
+      "algerian": "كيما",
+      "algerian_count": 4266,
+      "non_algerian": "بحال",
+      "non_algerian_count": 174,
+      "dz_to_other_ratio": "24.5x"
+    },
+    {
+      "concept": "please / thanks",
+      "algerian": "يعطيك الصحة / تعيش / يعيشك / صحيت",
+      "algerian_count": 16235,
+      "non_algerian": "عافاك",
+      "non_algerian_count": 95,
+      "dz_to_other_ratio": "170.9x"
+    },
+    {
+      "concept": "press / click",
+      "algerian": "تكليكي / تعبّز",
+      "algerian_count": 40,
+      "non_algerian": "تكبس (Levantine)",
+      "non_algerian_count": 10,
+      "dz_to_other_ratio": "4.0x"
+    }
+  ]
+}
