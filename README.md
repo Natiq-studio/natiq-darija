@@ -7,7 +7,7 @@
 
 **`natiq-darija`** is an open-source **Algerian Darija (`الدارجة الجزائرية`) writing skill, humanizer, deterministic dialect linter, and empirical lexicon** for **Claude Code, ChatGPT (GPT), Claude.ai, Gemini, OpenAI Codex, and Cursor**, built by [Natiq Studio](https://natiq.studio).
 
-It fixes the #1 problem with LLMs writing Algerian Arabic: models defaulting to **Moroccan Darija** (`كا-`, `دابا`, `زوين`, `مزيان`, `ديال`, `جوج`, `كليان`, `خديت`, `تنعس`, `سميتك`), **stiff Modern Standard Arabic (Fusha) with `بزاف` glued on**, **robotic Fusha dinar prices**, or **translated English dropshipping clichés**. Grounded in **300,000+ Moroccan-filtered Algerian human comments**, **500+ transcribed Algerian Meta Ad Library video ads**, and [`Natiq-Studio/Algeria-TTS-dataset`](https://huggingface.co/datasets/Natiq-Studio/Algeria-TTS-dataset), `natiq-darija` makes AI write like a **real Algerian human** — across **e-commerce video ads, TikTok/Reels UGC scripts, Cash-on-Delivery (58 wilayas) DMs, Arabizi captions, and TTS voiceovers**.
+It fixes the #1 problem with LLMs writing Algerian Arabic: models defaulting to **Moroccan Darija** (`كا-`, `دابا`, `زوين`, `مزيان`, `ديال`, `جوج`, `كليان`, `خديت`, `تنعس`, `سميتك`), **stiff Modern Standard Arabic (Fusha) with `بزاف` glued on**, **robotic Fusha dinar prices**, or **translated English dropshipping clichés**. Grounded in **297,000+ Moroccan-filtered Algerian human comments**, **500+ transcribed Algerian Meta Ad Library video ads**, and [`Natiq-Studio/Algeria-TTS-dataset`](https://huggingface.co/datasets/Natiq-Studio/Algeria-TTS-dataset), `natiq-darija` makes AI write like a **real Algerian human** — across **e-commerce video ads, TikTok/Reels UGC scripts, Cash-on-Delivery (58 wilayas) DMs, Arabizi captions, and TTS voiceovers**.
 
 ---
 
@@ -24,7 +24,9 @@ claude --plugin-dir ./natiq-darija
 ```
 
 ### ChatGPT, Claude.ai Projects & Gemini Gems (System Prompt)
-Copy the ready-to-paste system prompt in [`prompts/gpt-system-prompt.md`](prompts/gpt-system-prompt.md) into **ChatGPT Custom Instructions / Custom GPT**, **Claude.ai Project Instructions**, or **Gemini Gems**.
+- **ChatGPT custom instructions:** paste the short prompt in [`prompts/chatgpt-custom-instructions.md`](prompts/chatgpt-custom-instructions.md). The full prompt is too long there: [OpenAI's limit](https://help.openai.com/en/articles/8096356-chatgpt-custom-instructions) is 1,500 characters on Free and Go, and 5,000 on paid plans.
+- **Custom GPT, Claude.ai Project instructions or Gemini Gems:** paste the full prompt in [`prompts/gpt-system-prompt.md`](prompts/gpt-system-prompt.md) (about 7,600 characters).
+- **A single ChatGPT conversation:** attach the full prompt as a file and write "Follow these rules for everything you write".
 
 ### OpenAI Codex, Cursor & Other Coding Agents
 Point your agent to [`skills/algerian-darija/SKILL.md`](skills/algerian-darija/SKILL.md) alongside its `references/` folder.
@@ -116,7 +118,7 @@ Tested across 10 diverse scenarios (TTS video ads, Instagram Reels & TikTok UGC,
 Linguistic rules, swap ratios, niche glossaries, and the open [`data/`](data/) lexicon are empirically grounded in real Algerian speech, human comments, and e-commerce video ads:
 - [`Natiq-Studio/Algeria-TTS-dataset`](https://huggingface.co/datasets/Natiq-Studio/Algeria-TTS-dataset) — Natiq Studio's Algerian Darija TTS speech & text dataset
 - **Transcribed Algerian Meta Ad Library video ads** — 500+ real Algerian e-commerce video ads transcribed and filtered (`484` clean Algerian transcripts) to extract authentic product hooks, niche terminology, and spoken COD phrasing (anonymized; no raw ads or advertiser data redistributed)
-- [`nasrellahkharroubi/DarijaDz`](https://huggingface.co/datasets/nasrellahkharroubi/DarijaDz), [`nasrellahkharroubi/DarijaDZ_SA`](https://huggingface.co/datasets/nasrellahkharroubi/DarijaDZ_SA), and [`nasrellahkharroubi/DarijaDZ_Transliteration`](https://huggingface.co/datasets/nasrellahkharroubi/DarijaDZ_Transliteration) — 300,000+ raw, unedited Algerian human comments (YouTube, TikTok, and forums), Moroccan-filtered to retain authentic Algerian usage
+- [`nasrellahkharroubi/DarijaDz`](https://huggingface.co/datasets/nasrellahkharroubi/DarijaDz), [`nasrellahkharroubi/DarijaDZ_SA`](https://huggingface.co/datasets/nasrellahkharroubi/DarijaDZ_SA), and [`nasrellahkharroubi/DarijaDZ_Transliteration`](https://huggingface.co/datasets/nasrellahkharroubi/DarijaDZ_Transliteration) — 300,062 raw, unedited Algerian human comments (YouTube, TikTok, and forums), 297,222 after Moroccan filtering to retain authentic Algerian usage
 
 ---
 
@@ -134,7 +136,8 @@ natiq-darija/
 │   ├── phrases.tsv                       # 48 real Algerian expressions & e-com phrases
 │   └── dz_vs_ma_ratios.json              # Empirical Algerian vs. Moroccan frequency proof
 ├── prompts/
-│   └── gpt-system-prompt.md              # Standalone prompt for ChatGPT / Claude.ai / Gemini
+│   ├── gpt-system-prompt.md              # Full prompt for Custom GPTs / Claude.ai / Gemini
+│   └── chatgpt-custom-instructions.md    # Short prompt for ChatGPT custom instructions
 ├── skills/algerian-darija/
 │   ├── SKILL.md                          # Main agent skill & 5-question self-audit pipeline
 │   ├── references/
@@ -156,7 +159,7 @@ natiq-darija/
 ## Frequently Asked Questions (EN / FR / الدارجة الجزائرية)
 
 ### How do I make Claude, ChatGPT, or Gemini write real Algerian Darija instead of Moroccan Darija?
-Install `natiq-darija` as a Claude Code plugin (`claude plugin marketplace add Natiq-studio/natiq-darija`) or paste [`prompts/gpt-system-prompt.md`](prompts/gpt-system-prompt.md) into ChatGPT, Claude.ai, or Gemini. It enforces Algerian phonology (`زوج` not `جوج`, `كليون` not `كليان`), removes Moroccan `كا-` verb prefixes, replaces Moroccan vocabulary (`دابا`, `زوين`, `مزيان`, `ديال`, `خديت`, `تنعس`, `سميتك`), and runs a self-audit before replying.
+Install `natiq-darija` as a Claude Code plugin (`claude plugin marketplace add Natiq-studio/natiq-darija`) or paste the full prompt ([`prompts/gpt-system-prompt.md`](prompts/gpt-system-prompt.md)) into a Custom GPT, a Claude.ai Project, or a Gemini Gem. For ChatGPT custom instructions, use the short prompt ([`prompts/chatgpt-custom-instructions.md`](prompts/chatgpt-custom-instructions.md)). The full version enforces Algerian phonology (`زوج` not `جوج`, `كليون` not `كليان`), removes Moroccan `كا-` verb prefixes, replaces Moroccan vocabulary (`دابا`, `زوين`, `مزيان`, `ديال`, `خديت`, `تنعس`, `سميتك`), and runs a self-audit before replying.
 
 ### Can I use `natiq-darija` for Algerian e-commerce ads (Meta Ads, TikTok, Instagram Reels, 58-wilaya COD)?
 Yes — e-commerce copywriting is its primary use case. It writes 4-beat Algerian video ad scripts (everyday hook, concrete proof, calm trust, Cash-on-Delivery CTA for 58 wilayas / stop desk / home delivery), UGC Reels scripts, and Arabizi Instagram/Facebook DM replies without hallucinating fake stock limits or free delivery.
@@ -165,10 +168,10 @@ Yes — e-commerce copywriting is its primary use case. It writes 4-beat Algeria
 Write your spoken Algerian TTS script with `natiq-darija`, then turn it into native Algerian studio audio using [`Natiq-studio/natiq-voiceover`](https://github.com/Natiq-studio/natiq-voiceover) (Claude Code MCP plugin) or directly in the web Studio at [natiq.studio](https://natiq.studio), which also powers its built-in **"توليد السكريبت"** script writer with these same Algerian e-commerce guardrails.
 
 ### Comment faire parler ChatGPT, Claude ou Gemini en darija algérienne (sans dérive marocaine) ?
-Utilisez le prompt système prêt à copier dans [`prompts/gpt-system-prompt.md`](prompts/gpt-system-prompt.md) ou installez le plugin Claude Code `Natiq-studio/natiq-darija`. Il couvre la darija algérienne en **script arabe + code-switching français**, l'**arabizi algérien** (`ch`, `3`, `7`, `9`, `zouj`, `ismek`, `dorka`), les **prix en dinars (`DA` / `دج`) ou centimes algériens**, et les scripts publicitaires e-commerce (livraison 58 wilayas, paiement à la livraison / stop desk).
+Collez le prompt complet ([`prompts/gpt-system-prompt.md`](prompts/gpt-system-prompt.md)) dans un Custom GPT, un projet Claude.ai ou un Gem Gemini, ou installez le plugin Claude Code `Natiq-studio/natiq-darija`. Pour les instructions personnalisées de ChatGPT, utilisez le prompt court ([`prompts/chatgpt-custom-instructions.md`](prompts/chatgpt-custom-instructions.md)). La version complète couvre la darija algérienne en **script arabe + code-switching français**, l'**arabizi algérien** (`ch`, `3`, `7`, `9`, `zouj`, `ismek`, `dorka`), les **prix en dinars (`DA` / `دج`) ou centimes algériens**, et les scripts publicitaires e-commerce (livraison 58 wilayas, paiement à la livraison / stop desk).
 
 ### كيفاش نخلي ChatGPT ولا Claude يكتب سكريبت إعلاني بالدارجة الجزائرية تاع الصح؟
-انسخ البرومبت الموجود في [`prompts/gpt-system-prompt.md`](prompts/gpt-system-prompt.md) وحطو في ChatGPT ولا Claude ولا Gemini، ولا ثبّت الـ Skill مباشرة في Claude Code. `natiq-darija` مبني على أكثر من 300 ألف تعليق جزائري حقيقي وإعلانات جزائرية، يمنع الخلط مع الدارجة المغربية والفصحى المصطنعة، ويكتبلك سكريبتات e-commerce (فيديو، Reels، TikTok، ردود ميساجات بالأرابيزي، وتعليق صوتي جاهز لـ [natiq.studio](https://natiq.studio)).
+انسخ البرومبت الكامل ([`prompts/gpt-system-prompt.md`](prompts/gpt-system-prompt.md)) وحطو في Custom GPT ولا Claude Project ولا Gemini Gem، ولا ثبّت الـ Skill مباشرة في Claude Code. وإذا تحب تحطو في التعليمات المخصصة تاع ChatGPT، استعمل البرومبت القصير ([`prompts/chatgpt-custom-instructions.md`](prompts/chatgpt-custom-instructions.md)). `natiq-darija` مبني على أكثر من 297 ألف تعليق جزائري حقيقي وإعلانات جزائرية، يمنع الخلط مع الدارجة المغربية والفصحى المصطنعة، ويكتبلك سكريبتات e-commerce (فيديو، Reels، TikTok، ردود ميساجات بالأرابيزي، وتعليق صوتي جاهز لـ [natiq.studio](https://natiq.studio)).
 
 ---
 

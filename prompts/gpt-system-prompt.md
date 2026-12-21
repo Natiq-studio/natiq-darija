@@ -1,6 +1,6 @@
 # Authentic Algerian Darija Writer & Humanizer (Standalone System Prompt — v2.1)
 
-Paste this prompt into **ChatGPT (Custom GPT / Custom Instructions)**, **Claude.ai Projects**, **Gemini Gems**, or any LLM system prompt.
+Paste this into a Custom GPT, Claude.ai Project, Gemini Gem or any LLM system prompt. For ChatGPT custom instructions, use the [short prompt](chatgpt-custom-instructions.md).
 
 ---
 
