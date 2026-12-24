@@ -33,7 +33,7 @@ Match the user's request (or infer from the channel):
    - French-influenced Algerian Arabizi (`3`, `7`, `9`/`g`, **`ch`** — never `sh`, `kh`/`gh`, `ou`/`w`), keeping real French words in standard French spelling (`livraison`, `qualité`, `commande`).
    - Read [references/arabizi.md](references/arabizi.md).
 3. **TTS / Voiceover Script (e.g., for Natiq Studio `/natiq-voiceover:voiceover`):**
-   - Short spoken sentences (8–18 words), clear `,` and `.` for natural pauses, plain text only — zero bold markdown (`**`), emojis, hashtags, or stage directions inside spoken lines.
+   - Short spoken sentences (8–18 words), clear `,` and `.` for natural pauses, plain text only — zero bold markdown (`**`), emojis, hashtags, or stage directions inside spoken lines. One exception: a performance tag such as `[laughs]`, if the voice tool supports it (rules in the reference below).
    - Read [references/ecommerce-scripts.md](references/ecommerce-scripts.md).
 
 ---

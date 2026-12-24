@@ -105,6 +105,11 @@ Be direct, warm, and frictionless:
 When writing a script meant to be **read aloud by TTS** (such as Natiq Studio):
 - **Split into short spoken sentences** (8–18 words per sentence) with clear commas (`,`) and periods (`.`) where a human breathes.
 - **No stage directions, emojis, hashtags, or markdown bullets inside spoken lines.** Put visual notes in a separate column/field if the user asked for a storyboard.
+- **Performance tags only if the voice tool supports them.** Natiq voices do; another tool may read them aloud. Put the emotion in the words first, because the voice acts on what a sentence says. Ads, joy, anger and sadness need no tag. For what words cannot do, write the tag right before its words, two at most in a clip:
+  - `[laughs]` or `[giggles]` in a funny text, `[gasp]` for a shock, `[long pause]` just before the word you reveal.
+  - `[sigh]` or `[crying]` only if the user asked for it.
+  - `[whispers]`, `[tired]` and `[sarcastic]` last until the clip ends, so give that line its own clip.
+  - Example: `دخل للحانوت باش يشري الخبز، [laughs] وخرج بلا صباطو.` Leave the tags out of on-screen captions.
 - **Keep one voice register** across scenes — don't jump from street slang in Scene 1 to formal news-anchor MSA in Scene 3.
 - **Watch French words in TTS:** Common words spoken natively work cleanly either in Latin (`livraison`, `qualité`, `promo`) or established Algerian Arabic spelling (`ليفريزون`, `كاليتي`, `كوموند`) — stay consistent within one script and never invent phonetic guesses.
 - **Write Algerian prices naturally:** Either keep clear digits (`1800 دج`, `2500 DA`, `58 ولاية`) OR write exact spoken Algerian centimes (`DA × 100`, e.g., `ميتين وخمسين ألف` for `2500 DA`). **NEVER write Fusha dinar words** like `ألفين وخمسمية دينار`.
